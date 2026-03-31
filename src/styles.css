@@ -6,10 +6,18 @@
 @utility container {
   margin-inline: auto;
 }
+
 @theme {
   --color-mainColor: #6d91ee;
   --color-secondColor: #5180f6;
+
+  --color-danger-soft: #fef2f2;
+  --color-danger-subtle: #fee2e2;
+  --color-fg-danger-strong: #991b1b;
+
+  --radius-base: 0.5rem;
 }
+
 body {
   font-family: 'Poppins', sans-serif;
 }
