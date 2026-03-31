@@ -1,0 +1,31 @@
+<section class="bg-[#F5F7FA]">
+  <div class="flex justify-center">
+    <app-title title="Services"></app-title>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-10 max-w-7xl mx-auto">
+    @for (service of services; track $index) {
+      <div
+        class="group bg-white rounded-4xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col"
+      >
+        <div class="w-full h-64 overflow-hidden">
+          <img
+            [src]="service.img"
+            [alt]="service.title"
+            class="w-full h-full object-cover cursor-pointer group-hover:scale-110 transition-transform duration-500"
+          />
+        </div>
+        <div class="p-8 flex flex-col gap-4">
+          <h3 class="text-[#324473] text-xl font-bold">{{ service.title }}</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            {{ service.desc }}
+          </p>
+        </div>
+      </div>
+    }
+  </div>
+
+  <div class="mt-10 flex justify-center">
+    <app-button label="Help Me"></app-button>
+  </div>
+</section>

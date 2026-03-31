@@ -1,0 +1,36 @@
+.figure {
+  position: relative;
+  display: inline-block;
+  margin: 80px auto;
+  padding: 10px 40px;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.figure::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 40px;
+  background:
+    linear-gradient(135deg, transparent 45%, #6d91ee 45%, #6d91ee 50%, transparent 50%) no-repeat
+      top left / 100% 40%,
+    linear-gradient(45deg, transparent 45%, #6d91ee 45%, #6d91ee 50%, transparent 50%) no-repeat
+      bottom left / 100% 40%;
+}
+
+.figure::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 40px;
+  background:
+    linear-gradient(-135deg, transparent 45%, #6d91ee 45%, #6d91ee 50%, transparent 50%) no-repeat
+      top right / 100% 40%,
+    linear-gradient(-45deg, transparent 45%, #6d91ee 45%, #6d91ee 50%, transparent 50%) no-repeat
+      bottom right / 100% 40%;
+}
